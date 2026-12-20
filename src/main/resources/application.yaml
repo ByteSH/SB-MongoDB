@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: DEMO01
+
+logging:
+  level:
+    com.example.DEMO01: DEBUG
+
+# Log levels (high -> low):
+# ERROR > WARN > INFO > DEBUG > TRACE
