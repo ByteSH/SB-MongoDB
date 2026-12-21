@@ -1,6 +1,11 @@
 spring:
   application:
     name: DEMO01
+  mongodb:
+    uri: mongodb://localhost:27017/sb_mongodb
+
+server:
+  port: 8080
 
 logging:
   level:
